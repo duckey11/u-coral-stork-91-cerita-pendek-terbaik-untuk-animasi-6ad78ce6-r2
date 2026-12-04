@@ -26,7 +26,7 @@ STORY = (
     "Darman menggeleng, menunjuk langit yang mulai gelap. "
     "'Simpan saja, buat beli bensin.' "
     "Gadis itu tersenyum, menyalakan motornya, dan melaju perlahan. "
-    "Darman menatap lampu belakang motor itu sampai hilang di tikungan. "
+    "Darman mengikuti lampu belakang motor itu sampai hilang di tikungan. "
     "Ia berbalik, lalu berhenti. "
     "Uang lusuh itu terselip rapi di bawah tali kotak peralatannya, dan "
     "batu-batu di tepi jalan membentuk anak panah ke arah pulang."
